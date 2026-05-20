@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>האתר של אליסה ומיה</title>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Rubik+Glitch&display=swap" rel="stylesheet">
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.js"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        
+        <h1>האתר של<br>אליסה ומיה</h1>
+
+        <div class="intro-box">
+            היי! הגעתם לאתר של<br>
+            אליסה ומיה, קבלו<br>
+            הצצה ל-GUILTY PLEASURE שלנו!
+        </div>
+
+        <div class="image-grid">
+            <div class="grid-item">תמונה של<br>פסטה</div>
+            <div class="grid-item">תמונה של<br>מיטה</div>
+            <div class="grid-item">תמונה של<br>צדפים</div>
+            <div class="grid-item">תמונה של<br>תאילנד</div>
+            
+            <div class="grid-item">תמונה של תלוש<br>משכורת שמן</div>
+            <div class="grid-item">פס שיזוף</div>
+            <div class="grid-item">תמונה של<br>נמר</div>
+            <div class="grid-item">תמונה של<br>לוויס</div>
+        </div>
+
+        <div class="bottom-section">
+            
+            <div class="column">
+                <div class="songs-title">השירים שלנו 🎵</div>
+                <a href="https://www.youtube.com/results?search_query=עומר+אדם+תקופה+חרא" target="_blank" class="song-box">עומר אדם - תקופה חרא</a>
+                <a href="https://www.youtube.com/results?search_query=טונה+השם+ירחם" target="_blank" class="song-box">טונה - השם ירחם</a>
+                <a href="https://www.youtube.com/results?search_query=justin+bieber+beauty+and+a+beat" target="_blank" class="song-box english-text">BEAUTY AND THE BEAT - JUSTIN</a>
+            </div>
+
+            <div class="column">
+                
+                <div class="text-section">
+                    <h3>השעות האהובות עלינו -</h3>
+                    <p><strong>19:00</strong> שעה מושלמת</p>
+                    <p><strong>13:00</strong> שעת הפסקה צהריים</p>
+                    <p><strong>3:00</strong> תמיד מסקרן</p>
+                </div>
+
+                <div class="text-section">
+                    <h3>סדרות אהובות:</h3>
+                    <p>90210 בוורלי הילס</p>
+                    <p>חתונמי</p>
+                    <p class="english-text">PEAKY BLINDERS</p>
+                </div>
+
+            </div>
+            
+        </div> <div class="cards-wrapper">
+            
+            <div class="card-container">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500" alt="אליסה נוביקוב" class="profile-pic">
+                <h2>אליסה נוביקוב</h2>
+                <p class="subtitle">תקשורת חזותית @ בצלאל 🎓</p>
+                <div class="links-grid">
+                    <a href="#" class="link-btn">🎨 תיק עבודות (Behance)</a>
+                    <a href="#" class="link-btn">📸 אינסטגרם</a>
+                    <a href="#" class="link-btn">💼 לינקדאין</a>
+                </div>
+                <div class="qr-section">
+                    <p>סרקו כדי לשמור קשר:</p>
+                    <img src="https://images.unsplash.com/photo-1622616223204-c3c2b81d77cb?w=400" alt="QR Code אליסה" class="qr-image">
+                </div>
+            </div>
+
+            <div class="card-container">
+                <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=500" alt="מיה רוטמן" class="profile-pic">
+                <h2>מיה רוטמן</h2>
+                <p class="subtitle">תקשורת חזותית @ בצלאל 🎓</p>
+                <div class="links-grid">
+                    <a href="#" class="link-btn">🎨 תיק עבודות (Behance)</a>
+                    <a href="#" class="link-btn">📸 אינסטגרם</a>
+                    <a href="#" class="link-btn">💼 לינקדאין</a>
+                </div>
+                <div class="qr-section">
+                    <p>סרקו כדי לשמור קשר:</p>
+                    <img src="https://images.unsplash.com/photo-1622616223204-c3c2b81d77cb?w=400" alt="QR Code מיה" class="qr-image">
+                </div>
+            </div>
+
+        </div>
+        <a href="hello.html" class="insert-coin" style="display: block; text-decoration: none; color: inherit; position: relative; z-index: 99999; cursor: pointer;">
+            INSERT COIN TO CONTINUE_
+        </a>
+
+    </div>
+
+    <script>
+        let pastas = [];
+
+        function setup() {
+            // יצירת קנבס על כל המסך
+            let canvas = createCanvas(windowWidth, windowHeight);
+            
+            // מיקום הקנבס באופן קבוע והפיכתו ל"שקוף" ללחיצות (כדי שהקישורים עדיין יעבדו)
+            canvas.position(0, 0);
+            canvas.style('position', 'fixed');
+            canvas.style('top', '0');
+            canvas.style('left', '0');
+            canvas.style('z-index', '9999');
+            canvas.style('pointer-events', 'none'); 
+        }
+
+        function draw() {
+            clear(); // שומר על הרקע שקוף בכל פריים
+
+            // שימוש בפונקציה מהבריף: זיהוי לחיצת עכבר
+            if (mouseIsPressed) {
+                // ייצור פסטות במיקום של העכבר
+                for(let i = 0; i < 2; i++) {
+                    pastas.push(new Pasta(mouseX, mouseY));
+                }
+            }
+
+            // עדכון וציור של כל הפסטות
+            for (let i = pastas.length - 1; i >= 0; i--) {
+                pastas[i].update();
+                pastas[i].display();
+                
+                // מחיקת פסטות שיצאו מגבולות המסך כדי לשמור על ביצועים טובים
+                if (pastas[i].y > height + 50) {
+                    pastas.splice(i, 1);
+                }
+            }
+        }
+
+        // הגדרת המראה וההתנהגות של חתיכת פסטה (מקרוני)
+        class Pasta {
+            constructor(x, y) {
+                this.x = x + random(-20, 20);
+                this.y = y;
+                this.vy = random(3, 7); // מהירות נפילה
+                this.vx = random(-2, 2); // תזוזה הצידה
+                this.size = random(15, 30); // גודל
+                this.color = color(255, random(180, 220), 50); // גווני צהוב-כתום
+                this.rotation = random(TWO_PI); // זווית התחלתית
+                this.rotSpeed = random(-0.1, 0.1); // מהירות סיבוב באוויר
+            }
+
+            update() {
+                this.y += this.vy;
+                this.x += this.vx;
+                this.rotation += this.rotSpeed;
+            }
+
+            display() {
+                push();
+                translate(this.x, this.y);
+                rotate(this.rotation);
+                stroke(this.color);
+                strokeWeight(6);
+                noFill();
+                // ציור צורת חצי סהר
